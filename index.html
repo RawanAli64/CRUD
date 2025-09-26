@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CRUD Task</title>
+  <link rel="stylesheet" href="./css/all.min.css"/>
+  <link rel="stylesheet" href="./css/style.css"/>
+</head>
+<body>
+
+  <h1 class="storeHead">ELLE Bags</h1>
+  <div class="fullContainer">
+    <div class="dataContainer">
+      <label class="feild">Product Name:</label><br>
+      <input type="text" id="ProductName" class="inputSection" placeholder="Product Name">
+      <small class="error-message"></small>
+
+      <label class="feild">Product Category:</label><br>
+      <input type="text" id="ProductCategory" class="inputSection" placeholder="Product Category">
+      <small class="error-message"></small>
+
+      <label class="feild">Product Price:</label><br>
+      <input type="text" id="ProductPrice" class="inputSection" placeholder="Product Price">
+      <small class="error-message"></small>
+
+      <label class="feild">Product Tax:</label><br>
+      <input type="text" id="ProductTax" class="inputSection" placeholder="Product Tax %">
+      <small class="error-message"></small>
+
+      <label class="feild">Product Profit:</label><br>
+      <input type="text" id="ProductProfit" class="inputSection" placeholder="Product Profit">
+      <small class="error-message"></small>
+
+      <label class="feild">Product Discount:</label><br>
+      <input type="text" id="ProductDiscount" class="inputSection" placeholder="Product Discount">
+      <small class="error-message"></small>
+
+      <label class="feild">Product Sale Cost:</label><br>
+      <input type="text" id="ProductSaleCost" class="inputSection" placeholder="Product Sale Cost">
+
+      <label class="feild">Product Net Profit:</label><br>
+      <input type="text" id="ProductNetProfit" class="inputSection" placeholder="Product Net Profit">
+
+      <label class="feild">Product URL Image:</label><br>
+      <input type="text" id="ProductURLImage" class="inputSection" placeholder="Product URL Image">
+      <small class="error-message"></small>
+
+      <label class="feild">Product Quantity:</label><br>
+      <input type="text" id="ProductQuantity" class="inputSection" placeholder="Product Quantity">
+      <small class="error-message"></small>
+
+      <div class="controls">
+        <button id="AddProduct" class="AddProduct">Add Product</button>
+        <button id="ResetInputs" class="ResetInputs">Reset Inputs</button>
+      </div>
+    </div>
+
+    <div class="tableContainer">
+      <table id="collectData" class="collectData">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Category</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>

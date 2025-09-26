@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: whitesmoke;
+    min-height: 100vh;
+}
+.storeHead{
+    color: #800020;
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+    font-style: italic;
+    font-size: 35px;
+}
+.fullContainer{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.tableContainer{
+    padding: 40px;
+    background-color: #EDE0D4;
+    width: 30%;
+    border-radius: 50px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.collectData{
+    width: 100%;
+    border-collapse: collapse; 
+    font-weight: bold;
+    font-size: 20px;
+    color: #583101;
+}
+.collectData th,
+.collectData td {
+    border: 1px solid #8B5E34;
+    padding: 15px;
+    text-align: center;
+}
+.collectData th {
+    background-color: whitesmoke; 
+}
+
+.dataContainer{
+    margin: 30px;
+    padding: 40px;
+    background-color: #EDE0D4;
+    width: 30%;
+    border-radius: 50px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.feild{
+    color: #800020;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 10px;
+}
+.inputSection{
+    color: #583101;
+    margin-bottom: 15px;
+    margin-top: 10px;
+    padding: 10px;
+    width: 95%;
+    font-weight: bold;
+    border-radius: 10px;
+    border: none;
+}
+.inputSection::placeholder{
+    color: #8B5E34;
+}
+.controls{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.AddProduct{
+    font-size: 16px;
+    font-weight: bold;
+    padding: 8px;
+    margin: 5px;
+    width: 45%;
+    color: whitesmoke;
+    background-color: #583101;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.AddProduct:hover{
+    background-color: #006400;
+}
+.ResetInputs{
+    font-size: 16px;
+    font-weight: bold;
+    padding: 8px;
+    margin: 5px;
+    width: 45%;
+    color: whitesmoke;
+    background-color: #8B5E34;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.ResetInputs:hover{
+    background-color: #800020;
+}
+
+
+.error-message {
+  color: #e63946;
+  font-size: 13px;
+  margin-bottom: 8px;
+  display: block;
+}
+.inputSection.error {
+  border: 2px solid #e63946;
+}
